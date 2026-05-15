@@ -1,0 +1,5 @@
+# Welcome to the Winds of Change Mindustry wiki!
+## Current Mod Version: 0.1
+###Currently this mod isn't hosted yet on the mod browser but if you would like to manualy download it that's fine.
+###Contact me on discord at: Terrarix05 (I may not be online all the time)
+
