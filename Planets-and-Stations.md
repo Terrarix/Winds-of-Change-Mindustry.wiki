@@ -1,4 +1,6 @@
-There are 5 planets in Winds Of Change and 2 stations. Only one planet currently has been implemented. 
+<h1>DISCLAIMER NONE OF THIS PAGE IS FULLY CONFIRMED ONLY ICRONIS IS CONFIRMED</h1>
+
+There are 5 planets in Winds Of Change and 2 stations. Only one planet currently has been implemented.
 
 Planets:
 
