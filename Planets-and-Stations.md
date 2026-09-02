@@ -10,12 +10,8 @@ Planets:
 
 -Sonara [link here eventually]
 
--(name of lava planet) [link here eventually]
-
--(name of jungle planet) [link here eventually]
-
 Stations:
 
--Requiem [link here eventually] - Requim Refrence >:D
+-Requiem [link here eventually]
 
 -(final space platform name here) [link here eventually]
